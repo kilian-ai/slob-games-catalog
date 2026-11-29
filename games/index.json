@@ -1,19 +1,6 @@
 {
   "games": [
     {
-      "id": "kilian/260410030925",
-      "owner": "kilian",
-      "game_id": "260410030925",
-      "name": "Snake",
-      "checksum": "b937c2c3cf4e80de",
-      "content_hash": "b937c2c3cf4e80de",
-      "size": 5333,
-      "updated": "2026-05-09T14:34:38.389Z",
-      "version": "260417.211600",
-      "published": true,
-      "sprite_count": 46
-    },
-    {
       "id": "kilian/260412223655",
       "owner": "kilian",
       "game_id": "260412223655",
@@ -38,19 +25,6 @@
       "version": "260418.044442",
       "published": true,
       "sprite_count": 0
-    },
-    {
-      "id": "kilian/260418052217",
-      "owner": "kilian",
-      "game_id": "260418052217",
-      "name": "Boulder Dash Clone",
-      "checksum": "982a95cfb82cf91f",
-      "content_hash": "982a95cfb82cf91f",
-      "size": 3773,
-      "updated": "2026-05-09T14:34:45.448Z",
-      "version": "260419.004816",
-      "published": true,
-      "sprite_count": 46
     },
     {
       "id": "kilian/260504203731",
@@ -144,32 +118,6 @@
       "sprite_count": 0
     },
     {
-      "id": "kilian/bowl-toss-classic",
-      "owner": "kilian",
-      "game_id": "bowl-toss-classic",
-      "name": "Bowl Toss Classic",
-      "checksum": "2e9cc7aff3834b3b",
-      "content_hash": "2e9cc7aff3834b3b",
-      "size": 9926,
-      "updated": "2026-05-06T19:50:00Z",
-      "version": "v1",
-      "published": true,
-      "sprite_count": 4
-    },
-    {
-      "id": "kilian/bowl-toss-minimal",
-      "owner": "kilian",
-      "game_id": "bowl-toss-minimal",
-      "name": "Bowl Toss Minimal",
-      "checksum": "150b527c38a0a26e",
-      "content_hash": "150b527c38a0a26e",
-      "size": 10494,
-      "updated": "2026-05-06T19:50:00Z",
-      "version": "v1",
-      "published": true,
-      "sprite_count": 0
-    },
-    {
       "id": "kilian/brickstorm-dx",
       "owner": "kilian",
       "game_id": "brickstorm-dx",
@@ -180,19 +128,6 @@
       "updated": "2026-05-04T20:51:08.525Z",
       "version": "260412.070156",
       "published": false,
-      "sprite_count": 0
-    },
-    {
-      "id": "kilian/canvas-breaker-collision-demo",
-      "owner": "kilian",
-      "game_id": "canvas-breaker-collision-demo",
-      "name": "Canvas Breaker - Collision Demo",
-      "checksum": "f366a0700fe82ce1",
-      "content_hash": "f366a0700fe82ce1",
-      "size": 7001,
-      "updated": "2026-05-07T14:49:49.770Z",
-      "version": "260413.163138",
-      "published": true,
       "sprite_count": 0
     },
     {
@@ -220,19 +155,6 @@
       "version": "260416.190903",
       "published": true,
       "sprite_count": 0
-    },
-    {
-      "id": "kilian/kilian-ai-brickstorm-dx-260414235546-1",
-      "owner": "kilian",
-      "game_id": "kilian-ai-brickstorm-dx-260414235546-1",
-      "name": "brickstorm-dx",
-      "checksum": "b5eac8b1d1bbc4cf",
-      "content_hash": "b5eac8b1d1bbc4cf",
-      "size": 29389,
-      "updated": "2026-05-06T18:47:32.058Z",
-      "version": "260416.185816",
-      "published": true,
-      "sprite_count": 42
     },
     {
       "id": "kilian/kilian-ai-cut-the-rope-canvas-edition-260414235546-1",
@@ -274,45 +196,6 @@
       "sprite_count": 42
     },
     {
-      "id": "kilian/kilian-ai-pixel-runner-platformer-260414235547-1",
-      "owner": "kilian",
-      "game_id": "kilian-ai-pixel-runner-platformer-260414235547-1",
-      "name": "kilian-ai__pixel-runner-platformer-260414235547-1",
-      "checksum": "cc3a23876e187b40",
-      "content_hash": "cc3a23876e187b40",
-      "size": 29591,
-      "updated": "2026-05-06T18:48:51.384Z",
-      "version": "260416.185815",
-      "published": false,
-      "sprite_count": 42
-    },
-    {
-      "id": "kilian/kilian-ai-shooterx-260414235547-1",
-      "owner": "kilian",
-      "game_id": "kilian-ai-shooterx-260414235547-1",
-      "name": "kilian-ai__shooterx-260414235547-1",
-      "checksum": "454ca588fbdd3281",
-      "content_hash": "454ca588fbdd3281",
-      "size": 28544,
-      "updated": "2026-05-04T22:26:28.637Z",
-      "version": "260416.185816",
-      "published": false,
-      "sprite_count": 0
-    },
-    {
-      "id": "kilian/kilian-ai-snake-powerup-edition-260414235548-1",
-      "owner": "kilian",
-      "game_id": "kilian-ai-snake-powerup-edition-260414235548-1",
-      "name": "Snake Powerup Edition",
-      "checksum": "53a748ef2b64feb5",
-      "content_hash": "53a748ef2b64feb5",
-      "size": 21583,
-      "updated": "2026-05-09T05:27:59.420Z",
-      "version": "260506.132854",
-      "published": true,
-      "sprite_count": 0
-    },
-    {
       "id": "kilian/kilian-ai-socks-slippery-game-260414235549-1",
       "owner": "kilian",
       "game_id": "kilian-ai-socks-slippery-game-260414235549-1",
@@ -337,19 +220,6 @@
       "version": "260416.185815",
       "published": true,
       "sprite_count": 42
-    },
-    {
-      "id": "kilian/live-test-001",
-      "owner": "kilian",
-      "game_id": "live-test-001",
-      "name": "live-test-001",
-      "checksum": "dea1c3de746f78eb",
-      "content_hash": "dea1c3de746f78eb",
-      "size": 44,
-      "updated": "2026-05-06T19:44:10.442Z",
-      "version": "260504.004954",
-      "published": true,
-      "sprite_count": 52
     },
     {
       "id": "kilian/neon-tic-tac-toe",
@@ -378,97 +248,6 @@
       "sprite_count": 42
     },
     {
-      "id": "kilian/s18b598ace2d",
-      "owner": "kilian",
-      "game_id": "s18b598ace2d",
-      "name": "Snake",
-      "checksum": "18b598ace2def321",
-      "content_hash": "18b598ace2def321",
-      "size": 5668,
-      "updated": "2026-05-09T14:35:27.140Z",
-      "version": "260417.211601",
-      "published": true,
-      "sprite_count": 46
-    },
-    {
-      "id": "kilian/s383c2f693e6",
-      "owner": "kilian",
-      "game_id": "s383c2f693e6",
-      "name": "Arcanoid Ultra",
-      "checksum": "383c2f693e6c6b92",
-      "content_hash": "383c2f693e6c6b92",
-      "size": 21045,
-      "updated": "2026-05-09T14:35:33.809Z",
-      "version": "260417.211601",
-      "published": true,
-      "sprite_count": 46
-    },
-    {
-      "id": "kilian/s396fedefa2a",
-      "owner": "kilian",
-      "game_id": "s396fedefa2a",
-      "name": "Canvas Game Loading",
-      "checksum": "396fedefa2a016f5",
-      "content_hash": "396fedefa2a016f5",
-      "size": 2565,
-      "updated": "2026-05-06T18:49:57.872Z",
-      "version": "260416.210020",
-      "published": true,
-      "sprite_count": 34
-    },
-    {
-      "id": "kilian/s454ca588fbd",
-      "owner": "kilian",
-      "game_id": "s454ca588fbd",
-      "name": "ShooterX",
-      "checksum": "f3978aff9dcf2cd9",
-      "content_hash": "f3978aff9dcf2cd9",
-      "size": 21481,
-      "updated": "2026-05-09T14:35:49.987Z",
-      "version": "260417.211602",
-      "published": true,
-      "sprite_count": 46
-    },
-    {
-      "id": "kilian/s71e0d5ff47e",
-      "owner": "kilian",
-      "game_id": "s71e0d5ff47e",
-      "name": "Snake Game",
-      "checksum": "71e0d5ff47e6a509",
-      "content_hash": "71e0d5ff47e6a509",
-      "size": 270,
-      "updated": "2026-05-09T14:35:14.677Z",
-      "version": "v1",
-      "published": true,
-      "sprite_count": 46
-    },
-    {
-      "id": "kilian/sbaefe3f557b",
-      "owner": "kilian",
-      "game_id": "sbaefe3f557b",
-      "name": "Blast Zone!",
-      "checksum": "baefe3f557b0ec69",
-      "content_hash": "baefe3f557b0ec69",
-      "size": 27353,
-      "updated": "2026-05-04T22:25:42.772Z",
-      "version": "260416.210024",
-      "published": true,
-      "sprite_count": 0
-    },
-    {
-      "id": "kilian/sf3861a4bc35",
-      "owner": "kilian",
-      "game_id": "sf3861a4bc35",
-      "name": "Snake Classic",
-      "checksum": "f3861a4bc35da3b0",
-      "content_hash": "f3861a4bc35da3b0",
-      "size": 6815,
-      "updated": "2026-05-09T14:37:06.467Z",
-      "version": "260417.211605",
-      "published": true,
-      "sprite_count": 46
-    },
-    {
       "id": "kilian/sf52da07ab80",
       "owner": "kilian",
       "game_id": "sf52da07ab80",
@@ -486,52 +265,13 @@
       "owner": "kilian",
       "game_id": "snake",
       "name": "Snake",
-      "checksum": "a868f1721921b23b",
-      "content_hash": "a868f1721921b23b",
-      "size": 5763,
-      "updated": "2026-05-06T19:15:00Z",
-      "version": "260503.220523",
+      "checksum": "82d91a774c03e8fb",
+      "content_hash": "82d91a774c03e8fb",
+      "size": 10281,
+      "updated": "2026-11-29T22:53:50.685Z",
+      "version": "261129.225350",
       "published": true,
       "sprite_count": 0
-    },
-    {
-      "id": "kilian/snake-classic",
-      "owner": "kilian",
-      "game_id": "snake-classic",
-      "name": "Snake Classic",
-      "checksum": "12985b83f1f608a7",
-      "content_hash": "12985b83f1f608a7",
-      "size": 8116,
-      "updated": "2026-05-06T20:00:00Z",
-      "version": "260416.210017",
-      "published": true,
-      "sprite_count": 0
-    },
-    {
-      "id": "kilian/test-game",
-      "owner": "kilian",
-      "game_id": "test-game",
-      "name": "Test Game",
-      "checksum": "95d70659530e385b",
-      "content_hash": "95d70659530e385b",
-      "size": 28,
-      "updated": "2026-05-06T18:46:01.791Z",
-      "version": "260504.204250",
-      "published": true,
-      "sprite_count": 24
-    },
-    {
-      "id": "kilian/test-game-001",
-      "owner": "kilian",
-      "game_id": "test-game-001",
-      "name": "test-game-001",
-      "checksum": "53e4b2a7c22f7404",
-      "content_hash": "53e4b2a7c22f7404",
-      "size": 37,
-      "updated": "2026-05-06T19:44:20.436Z",
-      "version": "260503.224905",
-      "published": true,
-      "sprite_count": 52
     },
     {
       "id": "kilian/tetronix-canvas-tetris",
