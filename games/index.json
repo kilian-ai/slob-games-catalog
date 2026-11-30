@@ -343,11 +343,11 @@
       "owner": "kilian",
       "game_id": "neon-putt",
       "name": "Neon Putt",
-      "checksum": "6ce852473da153b7",
-      "content_hash": "6ce852473da153b7",
-      "size": 32742,
-      "updated": "2026-11-30T05:21:56.623Z",
-      "version": "261130.052156",
+      "checksum": "0f3ceee3d4ec8f4c",
+      "content_hash": "0f3ceee3d4ec8f4c",
+      "size": 33123,
+      "updated": "2026-11-30T05:23:38.755Z",
+      "version": "261130.052338",
       "published": true,
       "sprite_count": 0
     }
