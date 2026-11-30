@@ -311,6 +311,19 @@
       "version": "261130.042005",
       "published": true,
       "sprite_count": 0
+    },
+    {
+      "id": "kilian/glow-garrison",
+      "owner": "kilian",
+      "game_id": "glow-garrison",
+      "name": "Glow Garrison",
+      "checksum": "f6aca5d48ad9b0ec",
+      "content_hash": "f6aca5d48ad9b0ec",
+      "size": 34884,
+      "updated": "2026-11-30T04:51:28.318Z",
+      "version": "261130.045128",
+      "published": true,
+      "sprite_count": 0
     }
   ]
 }
