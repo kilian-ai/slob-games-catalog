@@ -298,6 +298,19 @@
       "version": "261130.033502",
       "published": true,
       "sprite_count": 0
+    },
+    {
+      "id": "kilian/orbit-hop",
+      "owner": "kilian",
+      "game_id": "orbit-hop",
+      "name": "Orbit Hop",
+      "checksum": "4557b1b309e6a4b7",
+      "content_hash": "4557b1b309e6a4b7",
+      "size": 21408,
+      "updated": "2026-11-30T04:20:05.551Z",
+      "version": "261130.042005",
+      "published": true,
+      "sprite_count": 0
     }
   ]
 }
