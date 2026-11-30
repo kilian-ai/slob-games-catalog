@@ -285,6 +285,19 @@
       "version": "261129.230055",
       "published": true,
       "sprite_count": 0
+    },
+    {
+      "id": "kilian/neon-swarm",
+      "owner": "kilian",
+      "game_id": "neon-swarm",
+      "name": "Neon Swarm",
+      "checksum": "83ffae1faec16c5c",
+      "content_hash": "83ffae1faec16c5c",
+      "size": 40196,
+      "updated": "2026-11-30T03:35:02.117Z",
+      "version": "261130.033502",
+      "published": true,
+      "sprite_count": 0
     }
   ]
 }
